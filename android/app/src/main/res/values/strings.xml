@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">dashboard-app-web</string>
+    <string name="title_activity_main">dashboard-app-web</string>
+    <string name="package_name">uttt.edu.mx.dashboar</string>
+    <string name="custom_url_scheme">uttt.edu.mx.dashboar</string>
+</resources>
